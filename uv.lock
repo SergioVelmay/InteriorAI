@@ -14,7 +14,6 @@ members = [
     "interiorai-frontend",
     "interiorai-shared",
 ]
-overrides = [{ name = "pillow", specifier = ">=13.0.0" }]
 
 [[package]]
 name = "altair"
@@ -574,6 +573,7 @@ dependencies = [
     { name = "interiorai-shared" },
     { name = "opencv-python-headless" },
     { name = "pandas" },
+    { name = "pillow" },
 ]
 
 [package.metadata]
@@ -584,6 +584,7 @@ requires-dist = [
     { name = "interiorai-shared", editable = "shared" },
     { name = "opencv-python-headless", specifier = ">=4.10" },
     { name = "pandas", specifier = ">=2.0" },
+    { name = "pillow", specifier = ">=13.0" },
 ]
 
 [[package]]
