@@ -11,6 +11,8 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); v
 - **`soupsieve` 4.1.4** (B-127): cierra tres alertas de Dependabot (dos altas). Para ello el
   proyecto exige ahora Python 3.11.5 o superior dentro de la 3.11; los contenedores y la CI ya
   usaban una 3.11 más reciente.
+- **Pillow sin forzar** (B-024): Gradio 6.33.0 ya admite Pillow 13, así que sobra el
+  `override-dependencies` que la imponía; el frontend la declara ahora con `pillow>=13.0`.
 
 ## [4.2.0] — 2026-11-08
 
