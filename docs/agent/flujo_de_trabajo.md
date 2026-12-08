@@ -115,6 +115,11 @@ Todo paso tiene su documento `docs/pasos/paso-NN-*.md` y una fila en
 Se pueden usar subsecciones para análisis, resultados o decisiones complejas; conserva las seis
 secciones principales y no afirmes una validación que no hayas ejecutado o consultado.
 
+La web pública y `README`, `CONTRIBUTING` y `SECURITY` están en español y en inglés: todo cambio en
+ellos se hace en los dos idiomas, con las reglas y el glosario de
+[`web_bilingue.md`](web_bilingue.md). La bitácora, `docs/agent/` y el `CHANGELOG.md` solo están en
+español.
+
 Si cambia la interfaz, revisa también las páginas afectadas de `docs/manual/`,
 `docs/referencia/interfaz.md` y `docs/agent/gradio_ui.md`. Asegúrate de que el texto y las capturas
 describan la misma interfaz. Las capturas del manual son parte de la presentación pública: se
@@ -139,7 +144,7 @@ Ejecuta las comprobaciones pertinentes y comunica la salida real, no una expecta
 uv run pytest
 uv run ruff check .
 uv run ruff format --check .
-uv run --group docs zensical build --strict
+uv run --group docs python tools/web.py build
 uvx pre-commit run --all-files
 ```
 

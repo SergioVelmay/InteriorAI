@@ -1,6 +1,8 @@
-# Documentación pública de InteriorAI (GitHub Pages, Paso 34), construida con Zensical (Paso 57).
-#   uv run --group docs zensical serve           # en local: http://127.0.0.1:8000/InteriorAI/
-#   uv run --group docs zensical build --strict  # lo que comprueba la CI
+# Documentación pública de InteriorAI (GitHub Pages, Paso 34), construida con Zensical (Paso 57),
+# en español (esta configuración, docs/) y en inglés (mkdocs.en.yml, docs/en/; Paso 58).
+#   uv run --group docs python tools/web.py build   # los dos idiomas, como la CI (en site/)
+#   uv run --group docs python tools/web.py serve   # los dos idiomas en http://127.0.0.1:8000/InteriorAI/
+#   uv run --group docs zensical serve              # solo el español, con recarga al editar
 # Se publica con .github/workflows/docs.yml al mergear en `main`.
 
 site_name: InteriorAI
@@ -15,10 +17,12 @@ edit_uri: edit/main/docs/
 copyright: Copyright &copy; 2026 Sergio Velasco · Licencia MIT
 
 docs_dir: docs
-# El contexto para agentes de IA y la bitácora de pasos se consultan en el repositorio.
+# El contexto para agentes de IA y la bitácora de pasos se consultan en el repositorio; en/ es la
+# web en inglés (otra construcción, mkdocs.en.yml).
 exclude_docs: |
   agent/
   pasos/
+  en/
 
 theme:
   name: material
@@ -58,9 +62,11 @@ theme:
 
 extra_css:
   - stylesheets/extra.css
-# Swagger de «API REST» (referencia/swagger.html): altura del iframe y tema claro/oscuro
 extra_javascript:
+  # Swagger de «API REST» (referencia/swagger.html): altura del iframe y tema claro/oscuro
   - javascripts/swagger.js
+  # Selector de idioma: la misma página en el otro idioma (Paso 58)
+  - javascripts/idioma.js
 
 # Zensical integra la búsqueda y el visor de imágenes; no ejecuta plugins de terceros.
 plugins:
@@ -95,6 +101,14 @@ extra:
     - icon: fontawesome/brands/github
       link: https://github.com/SergioVelmay/InteriorAI
       name: Repositorio en GitHub
+  # Selector de idioma: las dos webs tienen las mismas rutas, así que conserva la página.
+  alternate:
+    - name: Español
+      link: /InteriorAI/
+      lang: es
+    - name: English
+      link: /InteriorAI/en/
+      lang: en
 
 nav:
   - Inicio: index.md

@@ -1,0 +1,73 @@
+# Web pública de InteriorAI en inglés (Paso 58): hereda mkdocs.yml y solo cambia lo propio del
+# idioma. Las páginas están en docs/en/ con las mismas rutas que en español; las capturas, los
+# estilos, el script y el Swagger se copian de docs/ al construir (tools/web.py).
+#   uv run --group docs python tools/web.py build   # los dos idiomas, como la CI
+INHERIT: mkdocs.yml
+
+site_url: https://sergiovelmay.github.io/InteriorAI/en/
+site_description: >-
+  AI-assisted interior design studio with human approval at every stage: references, sketches,
+  composition and final render, with Azure AI Foundry.
+copyright: Copyright &copy; 2026 Sergio Velasco · MIT License
+edit_uri: edit/main/docs/en/
+
+docs_dir: docs/en
+site_dir: site/en
+exclude_docs: ""
+
+theme:
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue grey
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue grey
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/SergioVelmay/InteriorAI
+      name: GitHub repository
+
+nav:
+  - Home: index.md
+  - Getting started:
+      - primeros-pasos/index.md
+      - Installation: primeros-pasos/instalacion.md
+      - Configuration: primeros-pasos/configuracion.md
+  - User manual:
+      - manual/index.md
+      - 1. Projects: manual/proyectos.md
+      - 2. References: manual/referencias.md
+      - 3. Sketches: manual/bocetos.md
+      - 4. Composition: manual/composicion.md
+      - 5. Final render: manual/render-final.md
+      - 6. AI costs: manual/costes.md
+      - Tips: manual/consejos.md
+  - Technical reference:
+      - referencia/index.md
+      - Architecture: referencia/arquitectura.md
+      - REST API: referencia/api.md
+      - Data and storage: referencia/datos.md
+      - AI and costs: referencia/ia-y-costes.md
+      - Interface: referencia/interfaz.md
+  - Development:
+      - desarrollo/index.md
+      - Testing and CI: desarrollo/pruebas.md
+      - Operations and tools: desarrollo/operacion.md
+  - Project:
+      - proyecto/index.md
+      - Releases: proyecto/versiones.md
+      - Security: proyecto/seguridad.md
+      - Contributing: proyecto/contribuir.md
+      - License: proyecto/licencia.md

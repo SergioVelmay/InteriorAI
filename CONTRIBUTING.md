@@ -1,5 +1,7 @@
 # Cómo contribuir a InteriorAI
 
+**Español** · [English](CONTRIBUTING.en.md)
+
 ¡Gracias por tu interés! Avisos de fallos, ideas, mejoras de la documentación y código son
 bienvenidos. Participar en el proyecto supone aceptar su [código de conducta](CODE_OF_CONDUCT.md).
 
@@ -31,7 +33,7 @@ que corresponda. Antes, busca si ya existe una parecida.
     ```bash
     uv run pytest
     uv run ruff check . && uv run ruff format --check .
-    uv run --group docs zensical build --strict   # si tocas docs/ o mkdocs.yml
+    uv run --group docs python tools/web.py build   # si tocas la web (los dos idiomas)
     ```
 
 6. Abre una Pull Request a `main` con la plantilla. La CI debe quedar en verde.

@@ -114,3 +114,8 @@ CLAUDE.local.md
 
 # Documentación generada por Zensical (uv run --group docs zensical build)
 /site/
+# Web en inglés: lo común (capturas, estilos, script, Swagger) se copia de docs/ al construir
+# (tools/web.py); solo se versionan sus páginas.
+/docs/en/**
+!/docs/en/**/
+!/docs/en/**/*.md

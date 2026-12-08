@@ -35,7 +35,7 @@ interiorai-backend = { workspace = true }
 interiorai-frontend = { workspace = true }
 
 [tool.pytest.ini_options]
-testpaths = ["shared/tests", "backend/tests", "frontend/tests"]
+testpaths = ["shared/tests", "backend/tests", "frontend/tests", "tools/tests"]
 addopts = "-ra"
 asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"

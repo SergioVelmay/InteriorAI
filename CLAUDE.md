@@ -56,8 +56,9 @@ postman collection run postman/interiorai.postman_collection.json \
 
 ```bash
 # Documentación pública (GitHub Pages): https://sergiovelmay.github.io/InteriorAI/
-uv run --group docs zensical serve           # en local
-uv run --group docs zensical build --strict  # lo que comprueba la CI
+uv run --group docs zensical serve               # en local, solo el español, con recarga
+uv run --group docs python tools/web.py build    # los dos idiomas, lo que comprueba la CI
+uv run --group docs python tools/web.py serve    # los dos idiomas en http://127.0.0.1:8000/InteriorAI/
 cd backend && uv run python -m app.openapi # tras cambiar la API: docs/referencia/openapi.json
 ```
 
