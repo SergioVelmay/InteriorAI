@@ -12,7 +12,7 @@ furniture and inspiration) it generates sketches, a faithful composition and a r
 of each room. **Nothing moves forward without your choice**, and every action with a cost shows it
 beforehand.
 
-Built with FastAPI, Gradio and Azure AI Foundry. Version **4.2.0** ([CHANGELOG](CHANGELOG.md), in
+Built with FastAPI, Gradio and Azure AI Foundry. Version **4.3.0** ([CHANGELOG](CHANGELOG.md), in
 Spanish).
 
 📖 **Documentation:** <https://sergiovelmay.github.io/InteriorAI/en/> (installation, configuration,

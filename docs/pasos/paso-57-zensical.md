@@ -66,7 +66,10 @@ traducciones del tema, así que no se pueden configurar.
 
 ## 5. Estado final
 
-⏳ En revisión — rama `feat/paso-57`.
+✅ Cerrado — rama `feat/paso-57`, PR [#94](https://github.com/SergioVelmay/InteriorAI/pull/94)
+revisada y mergeada por el usuario (2026-12-08, commit `f320679`). Tras el merge, la web publicada
+en GitHub Pages sirve el Swagger nuevo (`referencia/swagger.html`, 200) y, comprobado con Edge,
+muestra los 32 endpoints con el iframe a la altura de su contenido.
 
 ## 6. Pendiente / futuro
 

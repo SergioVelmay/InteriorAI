@@ -6,6 +6,15 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); v
 
 ## [Sin publicar]
 
+## [4.3.0] — 2026-12-08
+
+La documentación, en español y en inglés, y construida con Zensical antes de que Material for
+MkDocs deje de mantenerse; además, las dependencias al día y sin alertas de seguridad abiertas.
+Bitácora: [docs/pasos/README.md](docs/pasos/README.md) (Pasos 57 a 59).
+
+Actualización desde la 4.2.0: sin cambios en el `.env` ni migración de datos. Si trabajas fuera
+de Docker, el proyecto exige ahora Python 3.11.5 o superior dentro de la 3.11.
+
 ### Añadido
 
 - **La web y los documentos principales, también en inglés** (Paso 58, B-128): toda la web de
@@ -436,6 +445,7 @@ cada etapa.
   escalada de privilegios, límites de recursos), usuario configurable (`APP_UID`/`APP_GID`) y
   comando de papelera (`listar`, `restaurar`, `vaciar` con confirmación).
 
+[4.3.0]: https://github.com/SergioVelmay/InteriorAI/releases/tag/v4.3.0
 [4.2.0]: https://github.com/SergioVelmay/InteriorAI/releases/tag/v4.2.0
 [4.1.0]: https://github.com/SergioVelmay/InteriorAI/releases/tag/v4.1.0
 [4.0.0]: https://github.com/SergioVelmay/InteriorAI/releases/tag/v4.0.0
