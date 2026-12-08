@@ -58,6 +58,7 @@ Todo en local, sin coste.
 | Enlaces internos del HTML generado (script propio sobre `site/`, página y anclaje) | ✅ 56 páginas, 0 enlaces rotos. Los 5 enlaces con anclaje entre páginas apuntan a los títulos traducidos |
 | Selector de idioma en Edge con Playwright (`tools/web.py serve`) | ✅ Bocetos → `/en/manual/bocetos/`, `/en/manual/composicion/` → `/manual/composicion/`, portadas en los dos sentidos, API REST y Licencia; 0 errores. Antes de `idioma.js`, los dos sentidos llevaban a la portada |
 | Páginas inglesas en Edge | ✅ Las capturas cargan (16 a 19 por página del manual, ninguna rota), el Swagger (7 grupos) y los diagramas mermaid traducidos se dibujan; 0 errores de consola en 10 páginas |
+| CI de la PR #95 | ✅ Lint y tests (48 s, con las 33 pruebas nuevas), gitleaks de todo el historial (13 s), Docker y extremo a extremo (4 min 39 s), construcción de la documentación en los dos idiomas (19 s). La publicación en GitHub Pages se omite, como corresponde en una PR |
 | Revisión de la traducción por muestreo | ✅ Inicio, Bocetos, Datos: textos de la interfaz en español con la traducción, cifras al estilo inglés, mismas secciones e imágenes |
 | `uv run ruff check .`, `uv run ruff format --check .` | ✅ All checks passed; 261 archivos ya formateados |
 | `uv run pytest` | ✅ 421 passed en 100,17 s (388 + las 33 nuevas) |
@@ -65,7 +66,10 @@ Todo en local, sin coste.
 
 ## 5. Estado final
 
-⏳ En revisión — rama `feat/paso-58`, sobre `feat/paso-57`.
+✅ Cerrado — rama `feat/paso-58`, PR [#95](https://github.com/SergioVelmay/InteriorAI/pull/95)
+revisada y mergeada por el usuario después de la #94 (2026-12-08, commit `bde2add`). Comprobado en
+la web publicada con Edge: `/InteriorAI/en/` responde y el selector conserva la página en los dos
+sentidos (Bocetos, Composición, portadas, API REST, Licencia), sin errores de consola.
 
 ## 6. Pendiente / futuro
 

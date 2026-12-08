@@ -10,6 +10,7 @@ The details of each release are in the
 
 | Release | Date | Highlights |
 |---------|------|------------|
+| [4.3.0](https://github.com/SergioVelmay/InteriorAI/releases/tag/v4.3.0) | 2026-12-08 | This documentation also in English, built with Zensical, and dependencies up to date with no security alerts |
 | [4.2.0](https://github.com/SergioVelmay/InteriorAI/releases/tag/v4.2.0) | 2026-11-08 | Overlay the SketchUp 3D schematic on any image and measure its fidelity, compose starting from the schematic itself, and your instructions saved with each image |
 | [4.1.0](https://github.com/SergioVelmay/InteriorAI/releases/tag/v4.1.0) | 2026-11-02 | Discard and restore candidates, preview when uploading a reference, buttons and controls locked while processing |
 | [4.0.0](https://github.com/SergioVelmay/InteriorAI/releases/tag/v4.0.0) | 2026-10-29 | More precise prompts, no compatibility with v1 (data schema v3), this documentation and prices checked against the actual bill |
@@ -23,6 +24,11 @@ The details of each release are in the
 git pull
 docker compose up --build -d
 ```
+
+### From 4.2.0 to 4.3.0
+
+No changes to the `.env` and no data migration. If you work outside Docker, the project now
+requires Python 3.11.5 or later within 3.11 (`uv sync` checks it).
 
 ### From 4.1.0 to 4.2.0
 
