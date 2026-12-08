@@ -12,5 +12,5 @@
 - [ ] pre-commit pasa (`uvx pre-commit run --all-files`)
 - [ ] Sin secretos, `.env` ni `data/`, y sin nombres comerciales de modelo en el código (solo roles)
 - [ ] Funciona en modo simulación (`AI_PROVIDER_MODE=mock`)
-- [ ] Documentación al día (`docs/`, `mkdocs build --strict`) si cambia el comportamiento; esquema de la API regenerado si cambia la API
+- [ ] Documentación al día (`docs/`, `zensical build --strict`) si cambia el comportamiento; esquema de la API regenerado si cambia la API
 - [ ] Commits en español con el formato `tipo: descripción`

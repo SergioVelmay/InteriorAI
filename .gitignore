@@ -112,5 +112,5 @@ desktop.ini
 .claude/settings.local.json
 CLAUDE.local.md
 
-# Documentación generada por MkDocs (uv run --group docs mkdocs build)
+# Documentación generada por Zensical (uv run --group docs zensical build)
 /site/

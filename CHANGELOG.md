@@ -6,6 +6,13 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); v
 
 ## [Sin publicar]
 
+### Cambiado
+
+- **La web de documentación, con Zensical** (Paso 57, B-103): Material for MkDocs deja de
+  mantenerse en mayo de 2027 y se pasa a Zensical, su sucesor. Mismo aspecto, páginas y
+  direcciones; el Swagger de la API se sigue pudiendo consultar, en claro y en oscuro. La búsqueda
+  es nueva (Ctrl+K), aunque de momento algunos de sus textos salen en inglés (B-129).
+
 ### Seguridad
 
 - **`soupsieve` 4.1.4** (B-127): cierra tres alertas de Dependabot (dos altas). Para ello el

@@ -116,4 +116,4 @@ completo de la API.
 Esquema OpenAPI completo, con todos los modelos de petición y respuesta
 ([descargar `openapi.json`](openapi.json)).
 
-<swagger-ui src="openapi.json"/>
+<iframe id="iai-swagger" src="swagger.html" title="Swagger de la API de InteriorAI"></iframe>

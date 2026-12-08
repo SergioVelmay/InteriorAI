@@ -8,7 +8,6 @@ repos:
         args: ["--maxkb=1024"]
       - id: check-merge-conflict
       - id: check-yaml
-        args: [--unsafe]  # mkdocs.yml usa etiquetas !!python/name (diagramas mermaid)
       - id: check-toml
       - id: check-json
       - id: detect-private-key

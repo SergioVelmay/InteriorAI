@@ -139,7 +139,7 @@ Ejecuta las comprobaciones pertinentes y comunica la salida real, no una expecta
 uv run pytest
 uv run ruff check .
 uv run ruff format --check .
-uv run --group docs mkdocs build --strict
+uv run --group docs zensical build --strict
 uvx pre-commit run --all-files
 ```
 
@@ -190,7 +190,7 @@ no la merges: la revisa y la mergea el usuario.
 
 Consulta los checks de la PR en GitHub. La CI actual ejecuta lint y tests, gitleaks sobre el
 historial y Docker con la colección Postman/Newman y Playwright; el workflow de documentación
-construye MkDocs en modo estricto cuando corresponde. En una PR, la publicación de Pages puede
+construye la web con Zensical en modo estricto cuando corresponde. En una PR, la publicación de Pages puede
 figurar como omitida: se publica al integrar en `main`.
 
 Cuando haya resultados, añade al documento del paso una fila `CI de la PR #N` con los trabajos y

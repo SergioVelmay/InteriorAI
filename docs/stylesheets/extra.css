@@ -4,3 +4,12 @@
 .md-typeset table:not([class]) td:first-child code {
   white-space: nowrap;
 }
+
+/* Swagger de «API REST» (Paso 57): iframe a todo el ancho, sin borde; la altura la pone
+   javascripts/swagger.js según el contenido. */
+#iai-swagger {
+  display: block;
+  width: 100%;
+  min-height: 20rem;
+  border: 0;
+}

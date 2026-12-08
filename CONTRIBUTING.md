@@ -31,7 +31,7 @@ que corresponda. Antes, busca si ya existe una parecida.
     ```bash
     uv run pytest
     uv run ruff check . && uv run ruff format --check .
-    uv run --group docs mkdocs build --strict   # si tocas docs/ o mkdocs.yml
+    uv run --group docs zensical build --strict   # si tocas docs/ o mkdocs.yml
     ```
 
 6. Abre una Pull Request a `main` con la plantilla. La CI debe quedar en verde.
