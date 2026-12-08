@@ -104,6 +104,13 @@ B-115 a B-126 del [backlog](BACKLOG.md). La línea principal es B-116, la geomet
 | 55 | [Superposición del esquema 3D](paso-55-superposicion.md) (B-123, B-124, B-125) | `feat/paso-55` | ✅ Cerrado |
 | 56 | [Versión 4.2.0](paso-56-version-4-2.md) (B-126) | `feat/paso-56` | ✅ Cerrado |
 
+Versión 4.3.0 (en preparación desde el 2026-12-08): la web con Zensical (B-103) y en español e
+inglés (B-128), más el mantenimiento de dependencias ya integrado en `main` (B-024, B-120, B-127).
+
+| Paso | Documento | Rama | Estado |
+|------|-----------|------|--------|
+| 57 | [La web con Zensical](paso-57-zensical.md) (B-103) | `feat/paso-57` | ⏳ En revisión |
+
 ## Plantilla de documento de paso
 
 ```markdown

@@ -12,11 +12,10 @@ dev = [
     "pytest-asyncio>=0.24",
     "ruff>=0.8",
 ]
-# Documentación pública (GitHub Pages): uv run --group docs mkdocs serve
+# Documentación pública (GitHub Pages): uv run --group docs zensical serve
+# Zensical está en 0.x y cambia a menudo: se admite solo la 0.1 (subir a mano tras probarla).
 docs = [
-    "mkdocs-glightbox>=0.4",
-    "mkdocs-material>=9.6",
-    "mkdocs-swagger-ui-tag>=0.7",
+    "zensical>=0.1.5,<0.2",
 ]
 # Pruebas de extremo a extremo (e2e/): uv run --group e2e pytest e2e
 e2e = [

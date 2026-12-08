@@ -1,6 +1,6 @@
-# Documentación pública de InteriorAI (GitHub Pages, Paso 34).
-#   uv run --group docs mkdocs serve           # en local: http://127.0.0.1:8000
-#   uv run --group docs mkdocs build --strict  # lo que comprueba la CI
+# Documentación pública de InteriorAI (GitHub Pages, Paso 34), construida con Zensical (Paso 57).
+#   uv run --group docs zensical serve           # en local: http://127.0.0.1:8000/InteriorAI/
+#   uv run --group docs zensical build --strict  # lo que comprueba la CI
 # Se publica con .github/workflows/docs.yml al mergear en `main`.
 
 site_name: InteriorAI
@@ -22,6 +22,7 @@ exclude_docs: |
 
 theme:
   name: material
+  variant: classic   # el aspecto de Material for MkDocs (el de Zensical por defecto es «modern»)
   language: es
   palette:
     - media: "(prefers-color-scheme: dark)"
@@ -57,19 +58,14 @@ theme:
 
 extra_css:
   - stylesheets/extra.css
+# Swagger de «API REST» (referencia/swagger.html): altura del iframe y tema claro/oscuro
+extra_javascript:
+  - javascripts/swagger.js
 
+# Zensical integra la búsqueda y el visor de imágenes; no ejecuta plugins de terceros.
 plugins:
-  - search:
-      lang: es
-  - glightbox:
-      zoomable: true
-      draggable: false
-  # Swagger de la referencia de la API, solo de consulta (sin «Try it out»: no hay backend)
-  - swagger-ui-tag:
-      docExpansion: none
-      filter: true
-      supportedSubmitMethods: []
-      syntaxHighlightTheme: monokai
+  - search
+  - glightbox
 
 markdown_extensions:
   - admonition
@@ -80,8 +76,8 @@ markdown_extensions:
       permalink: true
   - pymdownx.details
   - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_index: zensical.extensions.emoji.twemoji
+      emoji_generator: zensical.extensions.emoji.to_svg
   - pymdownx.highlight:
       anchor_linenums: true
   - pymdownx.inlinehilite
@@ -92,7 +88,7 @@ markdown_extensions:
       custom_fences:
         - name: mermaid
           class: mermaid
-          format: !!python/name:pymdownx.superfences.fence_code_format
+          format: pymdownx.superfences.fence_code_format
 
 extra:
   social:

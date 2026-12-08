@@ -76,11 +76,14 @@ Un test falla si se te olvida.
 
 ## Documentación
 
-Esta web está hecha con [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) a partir
-de [`docs/`](https://github.com/SergioVelmay/InteriorAI/tree/main/docs) y `mkdocs.yml`, y se
-publica sola en GitHub Pages al integrar en `main`.
+Esta web está hecha con [Zensical](https://zensical.org/), el sucesor de Material for MkDocs, a
+partir de [`docs/`](https://github.com/SergioVelmay/InteriorAI/tree/main/docs) y `mkdocs.yml`, y
+se publica sola en GitHub Pages al integrar en `main`.
 
 ```bash
-uv run --group docs mkdocs serve             # en local, con recarga
-uv run --group docs mkdocs build --strict    # lo que comprueba la CI
+uv run --group docs zensical serve             # en local, con recarga
+uv run --group docs zensical build --strict    # lo que comprueba la CI
 ```
+
+El Swagger de [API REST](../referencia/api.md) es `docs/referencia/swagger.html`, cargado en un
+iframe: Swagger UI llega de jsDelivr con la versión fijada y su hash de integridad.
