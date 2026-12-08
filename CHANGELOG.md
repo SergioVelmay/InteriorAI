@@ -6,6 +6,12 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); v
 
 ## [Sin publicar]
 
+### Seguridad
+
+- **`soupsieve` 4.1.4** (B-127): cierra tres alertas de Dependabot (dos altas). Para ello el
+  proyecto exige ahora Python 3.11.5 o superior dentro de la 3.11; los contenedores y la CI ya
+  usaban una 3.11 más reciente.
+
 ## [4.2.0] — 2026-11-08
 
 La geometría de tu esquema 3D, medida y a la vista: superponerlo sobre cualquier imagen, saber
