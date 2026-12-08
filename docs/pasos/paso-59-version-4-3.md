@@ -34,16 +34,22 @@ Publicar la 4.3.0 con lo hecho desde la 4.2.0:
 | `uv run pytest` | ✅ 421 passed (incluye el esquema OpenAPI con la versión nueva) |
 | `uvx pre-commit run --all-files` | ✅ |
 | `uv run --group docs python tools/web.py build` | ✅ Los dos idiomas sin avisos; 0 enlaces rotos en 56 páginas |
+| CI de la PR [#96](https://github.com/SergioVelmay/InteriorAI/pull/96) | ✅ Lint y tests (49 s), gitleaks de todo el historial (12 s), Docker y extremo a extremo (4 min 30 s), documentación (18 s). Publicar en GitHub Pages se omitió, como corresponde en una PR |
 | `/health` tras reconstruir Docker (`docker compose up --build -d --wait`) | ✅ `version` 4.3.0, `mode` `mock`; `data-init` Exited (0), backend y frontend healthy, frontend 200 |
 
 Coste del paso: **0 €**. Ninguna llamada a IA.
 
 ## 5. Estado final
 
-⏳ En revisión — rama `feat/paso-59`.
+✅ Cerrado — rama `feat/paso-59`, PR [#96](https://github.com/SergioVelmay/InteriorAI/pull/96)
+revisada y mergeada por el usuario (2026-12-08, commit `e410c80`). Con la CI de `main` en verde
+(CI y Documentación) y el OK del usuario: etiqueta anotada `v4.3.0` sobre `e410c80` y
+[Release «InteriorAI 4.3.0»](https://github.com/SergioVelmay/InteriorAI/releases/tag/v4.3.0), la
+última, con las notas del CHANGELOG (enlaces relativos reescritos a `blob/v4.3.0/`).
+
+Comprobado tras publicar: la Release y el enlace de sus notas devuelven 200; la página Versiones
+de la web lista la 4.3.0 en los dos idiomas; `/health` responde la versión 4.3.0 en `mock`.
 
 ## 6. Pendiente / futuro
 
 - **B-129**: los textos de la búsqueda de Zensical en inglés (revisar con cada actualización).
-- Tras el merge: reconstruir Docker y comprobar que `/health` da la 4.3.0; con el OK del usuario,
-  etiqueta `v4.3.0` y Release con las notas del CHANGELOG.
