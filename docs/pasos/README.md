@@ -110,6 +110,7 @@ inglés (B-128), más el mantenimiento de dependencias ya integrado en `main` (B
 | Paso | Documento | Rama | Estado |
 |------|-----------|------|--------|
 | 57 | [La web con Zensical](paso-57-zensical.md) (B-103) | `feat/paso-57` | ⏳ En revisión |
+| 58 | [La web en español e inglés](paso-58-web-bilingue.md) (B-128) | `feat/paso-58` | ⏳ En revisión |
 
 ## Plantilla de documento de paso
 

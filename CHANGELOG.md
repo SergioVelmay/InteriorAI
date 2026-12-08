@@ -6,6 +6,14 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); v
 
 ## [Sin publicar]
 
+### Añadido
+
+- **La web y los documentos principales, también en inglés** (Paso 58, B-128): toda la web de
+  documentación en <https://sergiovelmay.github.io/InteriorAI/en/>, con un selector de idioma en
+  la cabecera que abre la misma página en el otro idioma, y `README.en.md`, `CONTRIBUTING.en.md` y
+  `SECURITY.en.md`. La interfaz sigue en español: el manual en inglés cita sus textos con la
+  traducción y usa las mismas capturas.
+
 ### Cambiado
 
 - **La web de documentación, con Zensical** (Paso 57, B-103): Material for MkDocs deja de

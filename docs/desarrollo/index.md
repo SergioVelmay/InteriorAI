@@ -76,14 +76,22 @@ Un test falla si se te olvida.
 
 ## Documentación
 
-Esta web está hecha con [Zensical](https://zensical.org/), el sucesor de Material for MkDocs, a
-partir de [`docs/`](https://github.com/SergioVelmay/InteriorAI/tree/main/docs) y `mkdocs.yml`, y
-se publica sola en GitHub Pages al integrar en `main`.
+Esta web está hecha con [Zensical](https://zensical.org/), el sucesor de Material for MkDocs, y
+se publica sola en GitHub Pages al integrar en `main`. Está en dos idiomas, cada uno con su
+construcción: el español sale de [`docs/`](https://github.com/SergioVelmay/InteriorAI/tree/main/docs)
+y `mkdocs.yml`, y el inglés de `docs/en/` y `mkdocs.en.yml`, que hereda del primero. Las páginas
+tienen las mismas rutas en los dos, así que el selector de idioma abre la misma página. Las
+capturas, los estilos y el Swagger se guardan una sola vez en `docs/` y `tools/web.py` los copia
+al inglés al construir.
 
 ```bash
-uv run --group docs zensical serve             # en local, con recarga
-uv run --group docs zensical build --strict    # lo que comprueba la CI
+uv run --group docs python tools/web.py build   # los dos idiomas, lo que comprueba la CI
+uv run --group docs python tools/web.py serve   # los dos idiomas en http://127.0.0.1:8000/InteriorAI/
+uv run --group docs zensical serve              # solo el español, con recarga al editar
 ```
+
+Todo cambio en la web se hace en los dos idiomas: un test comprueba que tienen las mismas páginas,
+el mismo menú y que no falta ninguna imagen.
 
 El Swagger de [API REST](../referencia/api.md) es `docs/referencia/swagger.html`, cargado en un
 iframe: Swagger UI llega de jsDelivr con la versión fijada y su hash de integridad.

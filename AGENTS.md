@@ -51,7 +51,9 @@ habitación. **Ninguna etapa del pipeline avanza sin aprobación explícita del 
 - Python 3.11, type hints obligatorios, Pydantic v2 para modelos y validación.
 - Async de extremo a extremo en el backend (sin I/O bloqueante en el event loop).
 - `ruff` (lint + format, config en `ruff.toml`), línea máx. 100.
-- Identificadores en inglés; textos de UI, docs y mensajes de commit en español.
+- Identificadores en inglés; textos de UI, docs y mensajes de commit en español. La web pública,
+  `README`, `CONTRIBUTING` y `SECURITY` están además en inglés (`docs/en/`, `*.en.md`): todo cambio
+  en ellos se hace **en los dos idiomas** ([docs/agent/web_bilingue.md](docs/agent/web_bilingue.md)).
 - Tests con `pytest` junto a cada paquete (`*/tests/`), **sin `__init__.py`** y con nombres de
   archivo únicos en todo el repo (p. ej. `test_settings.py`, `test_api_health.py`).
 - Commits: `tipo: descripción` (`feat`, `fix`, `docs`, `chore`, `test`, `refactor`).
@@ -74,6 +76,7 @@ habitación. **Ninguna etapa del pipeline avanza sin aprobación explícita del 
 | `postman/` | Colección (flujo completo de la API v1), entorno local y `fixtures/` |
 | `data/` | Volumen de proyectos (gitignored): `proyectos.json`, `{id}/...` |
 | `docs/` + `mkdocs.yml` | Web pública (GitHub Pages, Zensical): `index.md`, `primeros-pasos/`, `manual/`, `referencia/`, `proyecto/`; se publica al mergear en `main` (`.github/workflows/docs.yml`) |
+| `docs/en/` + `mkdocs.en.yml` | La misma web en inglés, con las mismas rutas; `tools/web.py` construye los dos idiomas |
 | `docs/agent/` | Contexto técnico por materia (leer solo cuando aplique; fuera de la web) |
 | `docs/pasos/` | Bitácora de pasos y backlog (fuera de la web) |
 
@@ -82,5 +85,7 @@ habitación. **Ninguna etapa del pipeline avanza sin aprobación explícita del 
 - Integración con Azure AI Foundry, roles y costes → [docs/agent/azure_foundry.md](docs/agent/azure_foundry.md)
 - API FastAPI, almacenamiento y convenciones → [docs/agent/fast_api_specs.md](docs/agent/fast_api_specs.md)
 - Interfaz Gradio, tema y pestañas → [docs/agent/gradio_ui.md](docs/agent/gradio_ui.md)
+- La web en español e inglés, reglas de traducción y glosario →
+  [docs/agent/web_bilingue.md](docs/agent/web_bilingue.md)
 - Flujo completo de trabajo para tareas y nuevas funcionalidades →
   [docs/agent/flujo_de_trabajo.md](docs/agent/flujo_de_trabajo.md)

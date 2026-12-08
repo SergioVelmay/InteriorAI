@@ -1,5 +1,7 @@
 # Política de seguridad
 
+**Español** · [English](SECURITY.en.md)
+
 ## Cómo avisar de una vulnerabilidad
 
 **No abras una issue pública.** Usa el aviso privado de GitHub:

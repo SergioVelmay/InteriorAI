@@ -58,6 +58,7 @@ Todo en local, sin coste (la web no llama a la IA).
 | `uv run ruff check .`, `uv run ruff format --check .` | ✅ All checks passed; 228 archivos ya formateados |
 | `uv run pytest` | ✅ 388 passed en 102,32 s |
 | `uvx pre-commit run --all-files` | ✅ Todos los hooks pasan, también `check-yaml` ya sin `--unsafe` |
+| CI de la PR #94 | ✅ Lint y tests (50 s), gitleaks de todo el historial (6 s), Docker y extremo a extremo (4 min 12 s), construcción de la documentación (19 s). La publicación en GitHub Pages se omite, como corresponde en una PR |
 
 Limitación conocida, anotada como B-129: el cuadro de búsqueda nuevo de Zensical 0.1.5 trae algunos
 textos fijos en inglés («Search», «44 results», «No results», «Loading search…»). No usa las
